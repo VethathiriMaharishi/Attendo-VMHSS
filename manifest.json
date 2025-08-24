@@ -1,0 +1,51 @@
+{
+  "name": "Attendo",
+  "short_name": "Attendo",
+  "id": "/",
+  "description": "Attendo is a smart attendance management app for schools and organizations, with easy tracking, exporting, and offline support.",
+  "start_url": "/index.html",
+  "scope": "/",
+  "lang": "en",
+  "dir": "ltr",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#1976d2",
+  "icons": [
+    {
+      "src": "/icons/attendo-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/attendo-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/attendo-1024.png",
+      "sizes": "1024x1024",
+      "type": "image/png"
+    }
+  ],
+  "categories": [
+    "education",
+    "productivity",
+    "utilities"
+  ],
+  "prefer_related_applications": false,
+  "shortcuts": [
+    {
+      "name": "Mark Attendance",
+      "short_name": "Mark",
+      "description": "Go directly to attendance table",
+      "url": "/index.html#attendance"
+    },
+    {
+      "name": "Export Records",
+      "short_name": "Export",
+      "description": "Export attendance to PDF/Excel",
+      "url": "/index.html#export"
+    }
+  ]
+}
